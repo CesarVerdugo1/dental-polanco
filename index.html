@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Dental Polanco – Clínica dental en Zapopan, Jalisco. Ortodoncia infantil y odontología general. 118 reseñas 5.0 ⭐ en Google. Agenda tu cita por WhatsApp +52 33 1607 0488.">
+<meta name="keywords" content="dentista Zapopan, clínica dental Zapopan, ortodoncia infantil Zapopan, Dental Polanco, dentista Jalisco">
+<meta property="og:title" content="Dental Polanco | Dentista en Zapopan, Jalisco">
+<meta property="og:description" content="Especialistas en ortodoncia infantil y odontología general. 118 reseñas 5.0 estrellas. Agenda tu cita por WhatsApp.">
+<meta property="og:type" content="website">
+<title>Dental Polanco | Dentista en Zapopan, Jalisco</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root {
+  --navy: #0b2d59;
+  --navy-mid: #1a4a8a;
+  --navy-light: #1e5091;
+  --mint: #22c5b5;
+  --mint-light: #3dd6c7;
+  --mint-dark: #16a89a;
+  --white: #ffffff;
+  --off-white: #f6f9fc;
+  --gray-100: #eef2f7;
+  --gray-200: #dde4ee;
+  --gray-400: #94a3b8;
+  --gray-600: #526077;
+  --gray-800: #1e2d42;
+  --text: #2c3e56;
+  --wa: #25d366;
+  --wa-dark: #128c7e;
+  --shadow: 0 4px 24px rgba(11,45,89,.10);
+  --shadow-lg: 0 10px 44px rgba(11,45,89,.16);
+  --r: 14px;
+  --r-lg: 22px;
+  --t: .3s ease;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);overflow-x:hidden;line-height:1.6}
+h1,h2,h3,h4,h5{font-family:'Poppins',sans-serif;font-weight:700;line-height:1.2}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto}
+ul{list-style:none}
+
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 22px}
+
+.badge{display:inline-flex;align-items:center;gap:7px;background:rgba(34,197,181,.1);border:1px solid rgba(34,197,181,.28);color:var(--mint-dark);padding:5px 15px;border-radius:100px;font-size:.78rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:12px}
+.section-title{font-size:clamp(1.9rem,4vw,2.7rem);color:var(--navy);margin-bottom:14px}
+.section-title span{color:var(--mint)}
+.section-sub{font-size:1rem;color:var(--gray-600);max-width:580px;line-height:1.75}
+.section-header{text-align:center;margin-bottom:56px}
+.section-header .section-sub{margin:0 auto}
+
+.fade{opacity:0;transform:translateY(28px);transition:opacity .65s ease,transform .65s ease}
+.fade.show{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}.d5{transition-delay:.5s}
+
+/* ── NAVBAR ──────────────────────────── */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;padding:18px 0;transition:var(--t)}
+.nav.stuck{background:rgba(11,45,89,.97);backdrop-filter:blur(12px);padding:12px 0;box-shadow:0 4px 22px rgba(0,0,0,.22)}
+.nav .container{display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:38px;height:38px;background:var(--mint);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:#fff;flex-shrink:0}
+.logo-text{font-family:'Poppins',sans-serif;font-weight:700;font-size:1.15rem;color:#fff;line-height:1.1}
+.logo-sub{font-size:.6rem;font-weight:400;color:rgba(255,255,255,.55);letter-spacing:.1em;text-transform:uppercase;display:block}
+.nav-links{display:flex;align-items:center;gap:30px}
+.nav-links a{color:rgba(255,255,255,.82);font-size:.88rem;font-weight:500;position:relative;transition:var(--t)}
+.nav-links a::after{content:'';position:absolute;bottom:-3px;left:0;width:0;height:2px;background:var(--mint);transition:width var(--t)}
+.nav-links a:hover{color:#fff}
+.nav-links a:hover::after{width:100%}
+.nav-cta{background:var(--mint)!important;color:#fff!important;padding:9px 20px;border-radius:100px;font-weight:600!important;font-size:.84rem!important;transition:var(--t)!important}
+.nav-cta:hover{background:var(--mint-dark)!important;box-shadow:0 4px 16px rgba(34,197,181,.4)!important}
+.nav-cta::after{display:none!important}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px;z-index:1001;position:relative}
+.burger span{display:block;width:23px;height:2px;background:#fff;border-radius:2px;transition:var(--t)}
+
+/* ── HERO ────────────────────────────── */
+.hero{min-height:100vh;display:flex;align-items:center;background:linear-gradient(135deg,#061a38 0%,#0b2d59 45%,#0d3668 100%);position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 70% at 72% 50%,rgba(34,197,181,.13) 0%,transparent 60%),radial-gradient(ellipse 45% 50% at 20% 85%,rgba(34,197,181,.07) 0%,transparent 55%)}
+.hero-dots{position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:28px 28px}
+.hero .container{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:96px;padding-bottom:72px}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(34,197,181,.14);border:1px solid rgba(34,197,181,.3);color:var(--mint-light);padding:7px 17px;border-radius:100px;font-size:.78rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;margin-bottom:22px}
+.hero-badge i{color:#fbbf24;font-size:.75rem}
+.hero-title{font-size:clamp(2.2rem,4.5vw,3.6rem);font-weight:800;color:#fff;line-height:1.08;margin-bottom:18px}
+.hero-title .hl{color:var(--mint);display:block}
+.hero-sub{font-size:clamp(.95rem,1.4vw,1.1rem);color:rgba(255,255,255,.72);margin-bottom:38px;line-height:1.75;max-width:480px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:44px}
+.btn-wa{display:inline-flex;align-items:center;gap:9px;background:var(--wa);color:#fff;padding:15px 30px;border-radius:100px;font-weight:700;font-size:.97rem;box-shadow:0 4px 20px rgba(37,211,102,.35);transition:var(--t)}
+.btn-wa:hover{background:#1eb856;transform:translateY(-2px);box-shadow:0 8px 28px rgba(37,211,102,.5)}
+.btn-outline{display:inline-flex;align-items:center;gap:9px;background:transparent;color:#fff;padding:15px 30px;border-radius:100px;font-weight:600;font-size:.97rem;border:2px solid rgba(255,255,255,.28);transition:var(--t)}
+.btn-outline:hover{border-color:#fff;background:rgba(255,255,255,.09)}
+.hero-stats{display:flex;gap:28px;flex-wrap:wrap}
+.h-stat .num{font-family:'Poppins',sans-serif;font-size:1.75rem;font-weight:800;color:#fff;line-height:1}
+.h-stat .num .ac{color:var(--mint)}
+.h-stat .lbl{font-size:.72rem;color:rgba(255,255,255,.55);margin-top:3px;text-transform:uppercase;letter-spacing:.05em}
+.hero-visual{display:flex;justify-content:center;align-items:center;position:relative}
+.hero-card{background:rgba(255,255,255,.08);backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.14);border-radius:var(--r-lg);padding:38px 32px;text-align:center;max-width:340px;width:100%}
+.hc-icon{width:90px;height:90px;background:linear-gradient(135deg,var(--mint),var(--navy-mid));border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-size:2.2rem;color:#fff;box-shadow:0 8px 28px rgba(34,197,181,.3)}
+.hero-card h3{font-size:1.3rem;color:#fff;margin-bottom:7px}
+.hero-card p{color:rgba(255,255,255,.6);font-size:.87rem;margin-bottom:24px}
+.stars{display:flex;justify-content:center;gap:4px;margin-bottom:6px}
+.stars i{color:#fbbf24;font-size:1.05rem}
+.rev-count{color:rgba(255,255,255,.55);font-size:.83rem}
+.fl-badge{position:absolute;background:#fff;border-radius:11px;padding:9px 14px;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-lg);font-size:.78rem;font-weight:600;color:var(--navy);animation:bob 3.2s ease-in-out infinite}
+.fl-badge i{color:var(--mint);font-size:.95rem}
+.fl-b1{top:-18px;right:-16px;animation-delay:0s}
+.fl-b2{bottom:16px;left:-26px;animation-delay:1.6s}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pulse-ring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.45);opacity:0}}
+
+/* ── SCHEDULE STRIP ──────────────────── */
+.strip{background:var(--navy);border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);padding:14px 0}
+.strip .container{display:flex;align-items:center;justify-content:center;gap:36px;flex-wrap:wrap}
+.strip-item{display:flex;align-items:center;gap:8px;color:rgba(255,255,255,.8);font-size:.83rem}
+.strip-item i{color:var(--mint);font-size:.88rem}
+.strip-divider{width:1px;height:18px;background:rgba(255,255,255,.15)}
+
+/* ── SERVICES ────────────────────────── */
+.services{padding:96px 0;background:var(--off-white)}
+.services-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:22px}
+.svc-card{background:#fff;border-radius:var(--r);padding:34px 26px;text-align:center;border:1px solid var(--gray-200);transition:var(--t);flex:0 1 calc(33.33% - 15px);min-width:220px}
+.svc-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(34,197,181,.28)}
+.svc-icon{width:68px;height:68px;background:linear-gradient(135deg,rgba(34,197,181,.12),rgba(11,45,89,.06));border-radius:16px;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:1.7rem;color:var(--mint-dark);transition:var(--t)}
+.svc-card:hover .svc-icon{background:linear-gradient(135deg,var(--mint),var(--navy-mid));color:#fff;transform:scale(1.06)}
+.svc-card h3{font-size:1rem;color:var(--navy);margin-bottom:9px}
+.svc-card p{font-size:.85rem;color:var(--gray-600);line-height:1.6}
+
+/* ── WHY US ──────────────────────────── */
+.why{padding:96px 0;background:#fff}
+.why .container{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.why-content .section-title{text-align:left}
+.why-content .section-sub{text-align:left;margin-bottom:32px}
+.feats{display:flex;flex-direction:column;gap:18px}
+.feat{display:flex;align-items:flex-start;gap:14px}
+.feat-icon{width:42px;height:42px;min-width:42px;background:linear-gradient(135deg,var(--mint),var(--navy-mid));border-radius:11px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:.95rem}
+.feat h4{font-size:.93rem;color:var(--navy);margin-bottom:3px}
+.feat p{font-size:.83rem;color:var(--gray-600);line-height:1.55}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.stat-card{background:var(--off-white);border-radius:var(--r);padding:28px 22px;text-align:center;border:1px solid var(--gray-200);transition:var(--t)}
+.stat-card:hover{border-color:var(--mint);box-shadow:var(--shadow)}
+.stat-card.dark{background:linear-gradient(135deg,var(--navy),var(--navy-mid));border-color:transparent}
+.stat-card .sn{font-family:'Poppins',sans-serif;font-size:2.6rem;font-weight:800;color:var(--mint);line-height:1;margin-bottom:7px}
+.stat-card.dark .sn{color:var(--mint-light)}
+.stat-card .sl{font-size:.82rem;color:var(--gray-600);font-weight:500}
+.stat-card.dark .sl{color:rgba(255,255,255,.68)}
+.stat-card .si{font-size:1.4rem;color:var(--gray-400);margin-bottom:10px}
+.stat-card.dark .si{color:rgba(255,255,255,.3)}
+
+/* ── GALLERY ─────────────────────────── */
+.gallery{padding:96px 0;background:var(--off-white)}
+.gallery-tabs{display:flex;justify-content:center;gap:8px;margin-bottom:44px;flex-wrap:wrap}
+.gtab{padding:9px 22px;border-radius:100px;border:1.5px solid var(--gray-200);background:#fff;font-size:.85rem;font-weight:600;color:var(--gray-600);cursor:pointer;transition:var(--t)}
+.gtab.active,.gtab:hover{background:var(--navy);color:#fff;border-color:var(--navy)}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px}
+.g-item{border-radius:var(--r);overflow:hidden;position:relative;cursor:pointer;transition:var(--t)}
+.g-item:hover{transform:scale(1.02);box-shadow:var(--shadow-lg)}
+.g-ph{aspect-ratio:4/3;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--gray-100),var(--gray-200));position:relative;overflow:hidden}
+.g-ph::before{content:'';position:absolute;inset:0;background:linear-gradient(45deg,rgba(255,255,255,.3) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.3) 75%),linear-gradient(45deg,rgba(255,255,255,.3) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.3) 75%);background-size:20px 20px;background-position:0 0,10px 10px;opacity:.4}
+.g-ph i{font-size:2.2rem;color:var(--gray-400);position:relative;z-index:1}
+.g-ph span{font-size:.75rem;color:var(--gray-400);font-weight:600;text-transform:uppercase;letter-spacing:.06em;position:relative;z-index:1;text-align:center;padding:0 12px}
+.g-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(11,45,89,.78),transparent);display:flex;align-items:flex-end;padding:18px;opacity:0;transition:var(--t)}
+.g-item:hover .g-overlay{opacity:1}
+.g-overlay span{color:#fff;font-size:.82rem;font-weight:600}
+.ba-title{font-size:1.4rem;color:var(--navy);text-align:center;margin-bottom:28px;font-family:'Poppins',sans-serif}
+.ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ba-card{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--gray-200);transition:var(--t)}
+.ba-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.ba-imgs{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--gray-200)}
+.ba-side{aspect-ratio:3/4;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px}
+.ba-side.before{background:linear-gradient(160deg,#e4eaf4,#cdd5e2)}
+.ba-side.after{background:linear-gradient(160deg,#d0f4ef,#a8e8e1)}
+.ba-side i{font-size:1.9rem}
+.ba-side.before i{color:#aab5c8}
+.ba-side.after i{color:var(--mint)}
+.ba-side .ba-lbl{font-size:.63rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.ba-side.before .ba-lbl{color:var(--gray-400)}
+.ba-side.after .ba-lbl{color:var(--mint-dark)}
+.ba-info{padding:14px 16px}
+.ba-info h4{font-size:.88rem;color:var(--navy);margin-bottom:3px}
+.ba-info p{font-size:.78rem;color:var(--gray-600)}
+
+/* ── TESTIMONIALS ────────────────────── */
+.testimonials{padding:96px 0;background:linear-gradient(135deg,var(--navy) 0%,var(--navy-mid) 100%);position:relative;overflow:hidden}
+.testimonials::after{content:'';position:absolute;top:-80px;right:-80px;width:360px;height:360px;background:radial-gradient(circle,rgba(34,197,181,.14),transparent 70%);pointer-events:none}
+.testimonials .badge{background:rgba(34,197,181,.18);border-color:rgba(34,197,181,.35);color:var(--mint-light)}
+.testimonials .section-title{color:#fff}
+.testimonials .section-sub{color:rgba(255,255,255,.65)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.t-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.11);backdrop-filter:blur(8px);border-radius:var(--r);padding:30px 26px;transition:var(--t)}
+.t-card:hover{background:rgba(255,255,255,.11);transform:translateY(-4px);border-color:rgba(34,197,181,.28)}
+.t-stars{display:flex;gap:3px;margin-bottom:14px}
+.t-stars i{color:#fbbf24;font-size:.88rem}
+.t-text{color:rgba(255,255,255,.82);font-size:.9rem;line-height:1.72;margin-bottom:22px;font-style:italic}
+.t-author{display:flex;align-items:center;gap:11px}
+.t-avatar{width:42px;height:42px;background:linear-gradient(135deg,var(--mint),var(--navy-mid));border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:.95rem;color:#fff;flex-shrink:0}
+.t-name{font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:600;color:#fff}
+.t-service{font-size:.76rem;color:rgba(255,255,255,.5)}
+.google-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:46px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.13);border-radius:100px;padding:13px 30px;max-width:fit-content;margin-left:auto;margin-right:auto;flex-wrap:wrap}
+.google-logo{display:flex;align-items:center;gap:6px;font-family:'Poppins',sans-serif;font-size:.88rem;font-weight:700}
+.google-logo .g-g{color:#4285f4}.google-logo .g-o1{color:#ea4335}.google-logo .g-o2{color:#fbbc04}.google-logo .g-g2{color:#34a853}.google-logo .g-l{color:#ea4335}.google-logo .g-e{color:#4285f4}
+.g-row-stars{display:flex;gap:3px}.g-row-stars i{color:#fbbf24;font-size:.85rem}
+.g-row-text{color:#fff;font-weight:600;font-size:.9rem}
+.g-row-sub{color:rgba(255,255,255,.55);font-size:.8rem}
+
+/* ── CONTACT ─────────────────────────── */
+.contact{padding:96px 0;background:var(--off-white)}
+.contact .container{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.ci h2{font-size:clamp(1.7rem,3vw,2.3rem);color:var(--navy);margin-bottom:13px}
+.ci>p{color:var(--gray-600);margin-bottom:30px;line-height:1.72}
+.c-methods{display:flex;flex-direction:column;gap:13px;margin-bottom:28px}
+.c-method{display:flex;align-items:center;gap:14px;padding:14px;background:#fff;border-radius:var(--r);border:1px solid var(--gray-200);transition:var(--t);text-decoration:none;color:inherit}
+.c-method:hover{border-color:var(--mint);box-shadow:var(--shadow)}
+.c-mi{width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center;font-size:1.05rem;flex-shrink:0}
+.c-mi.wa{background:rgba(37,211,102,.1);color:var(--wa-dark)}
+.c-mi.ph{background:rgba(34,197,181,.1);color:var(--mint-dark)}
+.c-mi.mp{background:rgba(11,45,89,.07);color:var(--navy)}
+.c-mi.fb{background:rgba(24,119,242,.1);color:#1877f2}
+.c-mh{font-size:.84rem;font-weight:600;color:var(--navy);margin-bottom:2px}
+.c-ms{font-size:.82rem;color:var(--gray-600)}
+.btn-wa-full{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;padding:15px;border-radius:var(--r);font-weight:700;font-size:.97rem;box-shadow:0 4px 18px rgba(37,211,102,.28);transition:var(--t)}
+.btn-wa-full:hover{background:#1eb856;transform:translateY(-2px);box-shadow:0 8px 26px rgba(37,211,102,.45)}
+.cform{background:#fff;border-radius:var(--r-lg);padding:38px;box-shadow:var(--shadow);border:1px solid var(--gray-200)}
+.cform h3{font-size:1.35rem;color:var(--navy);margin-bottom:22px}
+.fg{margin-bottom:18px}
+.fg label{display:block;font-size:.83rem;font-weight:600;color:var(--gray-800);margin-bottom:7px}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px 15px;border:1.5px solid var(--gray-200);border-radius:10px;font-family:'Inter',sans-serif;font-size:.88rem;color:var(--text);transition:var(--t);outline:none;background:var(--off-white)}
+.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--mint);background:#fff;box-shadow:0 0 0 3px rgba(34,197,181,.1)}
+.fg textarea{resize:vertical;min-height:90px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fsub{width:100%;padding:13px;background:linear-gradient(135deg,var(--navy),var(--navy-mid));color:#fff;border:none;border-radius:10px;font-family:'Poppins',sans-serif;font-size:.97rem;font-weight:600;cursor:pointer;transition:var(--t);display:flex;align-items:center;justify-content:center;gap:8px}
+.fsub:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(11,45,89,.28)}
+.form-note{font-size:.75rem;color:var(--gray-400);text-align:center;margin-top:10px}
+.success-msg{display:none;background:rgba(34,197,181,.1);border:1px solid rgba(34,197,181,.3);border-radius:10px;padding:14px;text-align:center;color:var(--mint-dark);font-size:.88rem;font-weight:600;margin-top:14px}
+
+/* ── FLOATING WA ─────────────────────── */
+.wa-float{position:fixed;bottom:28px;right:28px;z-index:800}
+.wa-float a{display:flex;align-items:center;justify-content:center;width:58px;height:58px;background:var(--wa);border-radius:50%;color:#fff;font-size:1.55rem;box-shadow:0 4px 20px rgba(37,211,102,.48);transition:var(--t);position:relative}
+.wa-float a:hover{transform:scale(1.1);box-shadow:0 8px 30px rgba(37,211,102,.65)}
+.wa-float a::before{content:'';position:absolute;inset:-6px;border-radius:50%;border:2px solid rgba(37,211,102,.38);animation:pulse-ring 2.2s infinite}
+.wa-tip{position:absolute;right:66px;top:50%;transform:translateY(-50%);background:#fff;color:var(--navy);padding:7px 13px;border-radius:8px;font-size:.78rem;font-weight:600;white-space:nowrap;box-shadow:var(--shadow);opacity:0;transition:var(--t);pointer-events:none}
+.wa-tip::after{content:'';position:absolute;right:-6px;top:50%;transform:translateY(-50%);border:6px solid transparent;border-right:none;border-left-color:#fff}
+.wa-float:hover .wa-tip{opacity:1}
+
+/* ── FOOTER ──────────────────────────── */
+.footer{background:var(--gray-800);color:rgba(255,255,255,.75);padding:60px 0 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:44px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.09)}
+.fbrand>p{font-size:.86rem;line-height:1.72;color:rgba(255,255,255,.55);margin:14px 0 22px}
+.socials{display:flex;gap:10px}
+.soc{width:36px;height:36px;background:rgba(255,255,255,.07);border-radius:9px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.65);font-size:.95rem;transition:var(--t)}
+.soc:hover{background:var(--mint);color:#fff;transform:translateY(-2px)}
+.fcol h4{font-family:'Poppins',sans-serif;font-size:.92rem;font-weight:600;color:#fff;margin-bottom:18px}
+.flinks{display:flex;flex-direction:column;gap:9px}
+.flinks a{font-size:.83rem;color:rgba(255,255,255,.55);transition:var(--t);display:flex;align-items:center;gap:7px}
+.flinks a i{font-size:.65rem;color:var(--mint)}
+.flinks a:hover{color:#fff;padding-left:4px}
+.fcontact{display:flex;flex-direction:column;gap:11px}
+.fi{display:flex;align-items:flex-start;gap:9px;font-size:.83rem;color:rgba(255,255,255,.55)}
+.fi i{color:var(--mint);margin-top:2px;flex-shrink:0;font-size:.85rem}
+.footer-bottom{padding:18px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.footer-bottom p{font-size:.78rem;color:rgba(255,255,255,.35)}
+.footer-bottom .ac{color:var(--mint)}
+
+/* ── RESPONSIVE ──────────────────────── */
+@media(max-width:1024px){
+  .why .container{grid-template-columns:1fr;gap:44px}
+  .stats-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media(max-width:768px){
+  .nav-links{display:none;position:fixed;inset:0;background:var(--navy);flex-direction:column;justify-content:center;align-items:center;gap:28px;z-index:999}
+  .nav-links.open{display:flex}
+  .nav-links a{font-size:1.15rem}
+  .burger{display:flex}
+  .hero .container{grid-template-columns:1fr;text-align:center;padding-top:110px}
+  .hero-sub,.hero-btns{margin-left:auto;margin-right:auto}
+  .hero-btns{justify-content:center}
+  .hero-stats{justify-content:center}
+  .hero-visual{order:-1}
+  .hero-card{max-width:280px}
+  .fl-b1,.fl-b2{display:none}
+  .gallery-grid,.ba-grid{grid-template-columns:repeat(2,1fr)}
+  .t-grid{grid-template-columns:1fr}
+  .contact .container{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr;gap:28px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .strip .container{gap:16px}
+  .strip-divider{display:none}
+}
+@media(max-width:480px){
+  .svc-card{flex:1 1 100%}
+  .gallery-grid,.ba-grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr}
+  .hero-card{display:none}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .google-row{padding:11px 18px}
+  .cform{padding:26px 20px}
+  .contact .container,.why .container{padding:0 16px}
+}
+</style>
+</head>
+<body>
+
+<!-- WhatsApp Floating Button -->
+<div class="wa-float">
+  <a href="https://wa.me/523316070488?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Dental%20Polanco" target="_blank" rel="noopener" aria-label="Chatear por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <div class="wa-tip">¡Agenda tu cita!</div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <div class="container">
+    <a href="#" class="logo">
+      <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+      <div class="logo-text">
+        Dental Polanco
+        <span class="logo-sub">Zapopan, Jalisco</span>
+      </div>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#servicios">Servicios</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#galeria">Galería</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#contacto">Contacto</a>
+      <a href="https://wa.me/523316070488?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita" class="nav-cta" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i> Agendar Cita
+      </a>
+    </div>
+    <div class="burger" id="burger" aria-label="Menú" role="button" tabindex="0">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-dots"></div>
+  <div class="container">
+    <div class="hero-content fade">
+      <div class="hero-badge">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        &nbsp;118 Reseñas Verificadas en Google
+      </div>
+      <h1 class="hero-title">
+        Tu Sonrisa Merece
+        <span class="hl">el Mejor Cuidado</span>
+      </h1>
+      <p class="hero-sub">Especialistas en ortodoncia infantil y odontología general en Zapopan, Jalisco. Cuida la salud dental de toda tu familia con atención personalizada y tecnología de vanguardia.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/523316070488?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Dental%20Polanco" class="btn-wa" target="_blank" rel="noopener">
+          <i class="fab fa-whatsapp"></i> Agendar por WhatsApp
+        </a>
+        <a href="#servicios" class="btn-outline">
+          <i class="fas fa-th-large"></i> Ver Servicios
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="h-stat">
+          <div class="num"><span class="ac" data-count="118">0</span>+</div>
+          <div class="lbl">Reseñas Google</div>
+        </div>
+        <div class="h-stat">
+          <div class="num"><span class="ac">5.0</span>⭐</div>
+          <div class="lbl">Calificación</div>
+        </div>
+        <div class="h-stat">
+          <div class="num"><span class="ac" data-count="10">0</span>+</div>
+          <div class="lbl">Años de Exp.</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual fade d2">
+      <div class="hero-card">
+        <div class="hc-icon"><i class="fas fa-tooth"></i></div>
+        <h3>Dental Polanco</h3>
+        <p>Ortodoncia &amp; Odontología General</p>
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="rev-count">118 reseñas · Zapopan, Jal.</p>
+      </div>
+      <div class="fl-badge fl-b1">
+        <i class="fas fa-check-circle"></i> 100% Recomendado
+      </div>
+      <div class="fl-badge fl-b2">
+        <i class="fas fa-shield-alt"></i> Especialistas Certificados
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE STRIP -->
+<div class="strip">
+  <div class="container">
+    <div class="strip-item"><i class="fas fa-clock"></i><span>Lun – Vie: 9:00 am – 7:00 pm</span></div>
+    <div class="strip-divider"></div>
+    <div class="strip-item"><i class="fas fa-clock"></i><span>Sábado: 9:00 am – 2:00 pm</span></div>
+    <div class="strip-divider"></div>
+    <div class="strip-item"><i class="fas fa-phone"></i><span>+52 33 1607 0488</span></div>
+    <div class="strip-divider"></div>
+    <div class="strip-item"><i class="fas fa-map-marker-alt"></i><span>Av. Guadalupe 6691, Zapopan</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="servicios">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge fade"><i class="fas fa-teeth"></i> Nuestros Tratamientos</div>
+      <h2 class="section-title fade d1">Servicios <span>Dentales</span></h2>
+      <p class="section-sub fade d2">Ofrecemos una amplia gama de tratamientos para cuidar la salud bucal de toda tu familia, desde los más pequeños hasta los adultos.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card fade">
+        <div class="svc-icon"><i class="fas fa-teeth-open"></i></div>
+        <h3>Ortodoncia Infantil</h3>
+        <p>Tratamientos especializados para alinear los dientes de tus hijos en su etapa de crecimiento, logrando una sonrisa saludable desde temprana edad.</p>
+      </div>
+      <div class="svc-card fade d1">
+        <div class="svc-icon"><i class="fas fa-tooth"></i></div>
+        <h3>Limpieza Dental</h3>
+        <p>Profilaxis profesional para eliminar sarro, placa bacteriana y manchas superficiales. Dientes limpios y encías saludables en una sola visita.</p>
+      </div>
+      <div class="svc-card fade d2">
+        <div class="svc-icon"><i class="fas fa-magic"></i></div>
+        <h3>Blanqueamiento</h3>
+        <p>Técnica profesional de blanqueamiento para aclarar el tono de tus dientes de forma segura y efectiva, hasta 8 tonos más blanco.</p>
+      </div>
+      <div class="svc-card fade d3">
+        <div class="svc-icon"><i class="fas fa-syringe"></i></div>
+        <h3>Extracciones</h3>
+        <p>Extracciones simples y complejas con anestesia local, garantizando el máximo confort y una recuperación rápida para el paciente.</p>
+      </div>
+      <div class="svc-card fade d4">
+        <div class="svc-icon"><i class="fas fa-stethoscope"></i></div>
+        <h3>Revisión General</h3>
+        <p>Diagnóstico completo del estado de tu salud bucal con radiografías digitales y plan de tratamiento personalizado sin costo adicional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why" id="nosotros">
+  <div class="container">
+    <div class="why-content fade">
+      <div class="badge"><i class="fas fa-award"></i> ¿Por qué elegirnos?</div>
+      <h2 class="section-title">Lo que nos hace <span>diferentes</span></h2>
+      <p class="section-sub">Más de una década de experiencia, especialistas certificados y un compromiso genuino con la salud de nuestros pacientes.</p>
+      <div class="feats" style="margin-top:28px">
+        <div class="feat">
+          <div class="feat-icon"><i class="fas fa-star"></i></div>
+          <div>
+            <h4>118 Reseñas con Calificación 5.0 ⭐</h4>
+            <p>Somos la clínica dental mejor calificada en Zapopan según Google. Nuestra reputación habla por sí sola.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-icon"><i class="fas fa-user-md"></i></div>
+          <div>
+            <h4>Especialistas Certificados</h4>
+            <p>Nuestros doctores cuentan con cédula profesional y especialidades avaladas por instituciones reconocidas.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-icon"><i class="fas fa-heart"></i></div>
+          <div>
+            <h4>Atención Personalizada</h4>
+            <p>Cada paciente recibe un plan de tratamiento a medida. Te acompañamos en cada paso con calidez y profesionalismo.</p>
+          </div>
+        </div>
+        <div class="feat">
+          <div class="feat-icon"><i class="fas fa-child"></i></div>
+          <div>
+            <h4>Ambiente Amigable para Niños</h4>
+            <p>Clínica pensada para que los más pequeños se sientan seguros y cómodos durante cada visita.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="stats-grid fade d2">
+      <div class="stat-card dark">
+        <div class="si"><i class="fas fa-star"></i></div>
+        <div class="sn">5.0</div>
+        <div class="sl">Calificación Google</div>
+      </div>
+      <div class="stat-card">
+        <div class="si"><i class="fas fa-comments"></i></div>
+        <div class="sn">118</div>
+        <div class="sl">Reseñas Verificadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="si"><i class="fas fa-calendar-check"></i></div>
+        <div class="sn">10+</div>
+        <div class="sl">Años de Experiencia</div>
+      </div>
+      <div class="stat-card dark">
+        <div class="si"><i class="fas fa-smile"></i></div>
+        <div class="sn">∞</div>
+        <div class="sl">Sonrisas Transformadas</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="galeria">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge fade"><i class="fas fa-images"></i> Nuestra Clínica</div>
+      <h2 class="section-title fade d1">Galería &amp; <span>Antes / Después</span></h2>
+      <p class="section-sub fade d2">Conoce nuestras instalaciones y los increíbles resultados que logramos para nuestros pacientes.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item fade">
+        <div class="g-ph" style="background:linear-gradient(135deg,#d9e4f0,#b8cfe4)">
+          <i class="fas fa-clinic-medical"></i>
+          <span>Sala de Consulta</span>
+        </div>
+        <div class="g-overlay"><span>Sala de Consulta Principal</span></div>
+      </div>
+      <div class="g-item fade d1">
+        <div class="g-ph" style="background:linear-gradient(135deg,#daf0ee,#b4e4df)">
+          <i class="fas fa-couch"></i>
+          <span>Sala de Espera</span>
+        </div>
+        <div class="g-overlay"><span>Sala de Espera Confortable</span></div>
+      </div>
+      <div class="g-item fade d2">
+        <div class="g-ph" style="background:linear-gradient(135deg,#e8e0f0,#d0c4e8)">
+          <i class="fas fa-microscope"></i>
+          <span>Equipo de Diagnóstico</span>
+        </div>
+        <div class="g-overlay"><span>Radiografías Digitales</span></div>
+      </div>
+      <div class="g-item fade d1">
+        <div class="g-ph" style="background:linear-gradient(135deg,#f0e8d9,#e4d0b4)">
+          <i class="fas fa-tooth"></i>
+          <span>Área de Ortodoncia</span>
+        </div>
+        <div class="g-overlay"><span>Área de Ortodoncia Infantil</span></div>
+      </div>
+      <div class="g-item fade d2">
+        <div class="g-ph" style="background:linear-gradient(135deg,#d9eef0,#b4dae4)">
+          <i class="fas fa-tools"></i>
+          <span>Esterilización</span>
+        </div>
+        <div class="g-overlay"><span>Área de Esterilización Certificada</span></div>
+      </div>
+      <div class="g-item fade d3">
+        <div class="g-ph" style="background:linear-gradient(135deg,#e4f0d9,#c4e4b4)">
+          <i class="fas fa-user-md"></i>
+          <span>Nuestro Equipo</span>
+        </div>
+        <div class="g-overlay"><span>Equipo de Especialistas</span></div>
+      </div>
+    </div>
+
+    <h3 class="ba-title fade" style="margin-top:56px">Transformaciones Reales — <span style="color:var(--mint)">Antes &amp; Después</span></h3>
+    <div class="ba-grid">
+      <div class="ba-card fade">
+        <div class="ba-imgs">
+          <div class="ba-side before"><i class="fas fa-tooth"></i><span class="ba-lbl">Antes</span></div>
+          <div class="ba-side after"><i class="fas fa-teeth"></i><span class="ba-lbl">Después</span></div>
+        </div>
+        <div class="ba-info"><h4>Ortodoncia Infantil</h4><p>Tratamiento completo 18 meses · Brackets metálicos</p></div>
+      </div>
+      <div class="ba-card fade d1">
+        <div class="ba-imgs">
+          <div class="ba-side before"><i class="fas fa-tooth"></i><span class="ba-lbl">Antes</span></div>
+          <div class="ba-side after"><i class="fas fa-teeth"></i><span class="ba-lbl">Después</span></div>
+        </div>
+        <div class="ba-info"><h4>Blanqueamiento Dental</h4><p>Resultado en 2 sesiones · +6 tonos más claro</p></div>
+      </div>
+      <div class="ba-card fade d2">
+        <div class="ba-imgs">
+          <div class="ba-side before"><i class="fas fa-tooth"></i><span class="ba-lbl">Antes</span></div>
+          <div class="ba-side after"><i class="fas fa-teeth"></i><span class="ba-lbl">Después</span></div>
+        </div>
+        <div class="ba-info"><h4>Limpieza Profunda</h4><p>Eliminación de sarro y manchas · 1 sesión</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonios">
+  <div class="container">
+    <div class="section-header">
+      <div class="badge fade"><i class="fas fa-quote-left"></i> Testimonios</div>
+      <h2 class="section-title fade d1">Lo que dicen nuestros <span>pacientes</span></h2>
+      <p class="section-sub fade d2">Más de 118 familias confían en Dental Polanco para cuidar su salud bucal. Estas son algunas de sus historias.</p>
+    </div>
+    <div class="t-grid">
+      <div class="t-card fade">
+        <div class="t-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="t-text">"Llevé a mi hija de 8 años y quedé encantada. La doctora fue muy paciente y le explicó todo de una forma que no le dio miedo. Ahora mi niña quiere ir al dentista, ¡cosa que antes era imposible! El tratamiento de ortodoncia va excelente."</p>
+        <div class="t-author">
+          <div class="t-avatar">MG</div>
+          <div>
+            <div class="t-name">María González</div>
+            <div class="t-service">Ortodoncia Infantil</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-card fade d1">
+        <div class="t-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="t-text">"Llegué con mucho miedo al dentista, llevaba años sin ir. Me atendieron con mucha amabilidad y sin juzgarme. Me hicieron limpieza y blanqueamiento y el resultado fue increíble. Por primera vez en años sonrío con confianza. ¡Totalmente recomendado!"</p>
+        <div class="t-author">
+          <div class="t-avatar">RH</div>
+          <div>
+            <div class="t-name">Roberto Hernández</div>
+            <div class="t-service">Limpieza y Blanqueamiento</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-card fade d2">
+        <div class="t-stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i><i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p class="t-text">"Toda mi familia viene aquí desde hace dos años. La atención es excelente, los precios justos y siempre hay citas disponibles rápido por WhatsApp. Es la clínica dental que buscaba cerca de casa en Zapopan. Los recomiendo al 100%."</p>
+        <div class="t-author">
+          <div class="t-avatar">AL</div>
+          <div>
+            <div class="t-name">Ana Lara</div>
+            <div class="t-service">Odontología General Familiar</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="google-row fade" style="margin-top:46px">
+      <div class="google-logo">
+        <span class="g-g">G</span><span class="g-o1">o</span><span class="g-o2">o</span><span class="g-g2">g</span><span class="g-l">l</span><span class="g-e">e</span>
+      </div>
+      <div class="g-row-stars">
+        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        <i class="fas fa-star"></i><i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="g-row-text">5.0</div>
+      <div class="g-row-sub">· 118 reseñas verificadas</div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contacto">
+  <div class="container">
+    <div class="ci fade">
+      <h2>¿Listo para <span style="color:var(--mint)">transformar</span> tu sonrisa?</h2>
+      <p>Agenda tu cita de manera fácil y rápida. Respondemos en minutos por WhatsApp. También puedes llamarnos o visitarnos directamente en nuestro consultorio.</p>
+      <div class="c-methods">
+        <a href="https://wa.me/523316070488?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Dental%20Polanco" class="c-method" target="_blank" rel="noopener">
+          <div class="c-mi wa"><i class="fab fa-whatsapp"></i></div>
+          <div><div class="c-mh">WhatsApp (más rápido)</div><div class="c-ms">+52 33 1607 0488 · Respuesta en minutos</div></div>
+        </a>
+        <a href="tel:+523316070488" class="c-method">
+          <div class="c-mi ph"><i class="fas fa-phone"></i></div>
+          <div><div class="c-mh">Llamada telefónica</div><div class="c-ms">+52 33 1607 0488</div></div>
+        </a>
+        <a href="https://maps.app.goo.gl/KnJybCrhr2jmZEkV8" class="c-method" target="_blank" rel="noopener">
+          <div class="c-mi mp"><i class="fas fa-map-marker-alt"></i></div>
+          <div><div class="c-mh">Visítanos</div><div class="c-ms">Av. Guadalupe 6691, Zapopan, Jalisco</div></div>
+        </a>
+        <a href="https://www.facebook.com/dralilianapolanco/?locale=es_LA" class="c-method" target="_blank" rel="noopener">
+          <div class="c-mi fb"><i class="fab fa-facebook-f"></i></div>
+          <div><div class="c-mh">Facebook</div><div class="c-ms">Dental Polanco · Síguenos para novedades</div></div>
+        </a>
+      </div>
+      <a href="https://wa.me/523316070488?text=Hola%2C%20me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Dental%20Polanco" class="btn-wa-full" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp" style="font-size:1.2rem"></i> Agendar Cita por WhatsApp Ahora
+      </a>
+    </div>
+    <div class="cform fade d2">
+      <h3><i class="fas fa-calendar-plus" style="color:var(--mint);margin-right:8px"></i>Solicitar Información</h3>
+      <form id="contactForm" novalidate>
+        <div class="frow">
+          <div class="fg">
+            <label for="nombre">Nombre completo *</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+          </div>
+          <div class="fg">
+            <label for="telefono">Teléfono / WhatsApp *</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="+52 33 ···· ····" required>
+          </div>
+        </div>
+        <div class="fg">
+          <label for="servicio">Servicio de interés</label>
+          <select id="servicio" name="servicio">
+            <option value="">— Selecciona un servicio —</option>
+            <option>Ortodoncia Infantil</option>
+            <option>Limpieza Dental</option>
+            <option>Blanqueamiento</option>
+            <option>Extracciones</option>
+            <option>Revisión General</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="fg">
+          <label for="mensaje">Mensaje (opcional)</label>
+          <textarea id="mensaje" name="mensaje" placeholder="¿Tienes alguna pregunta o comentario especial?"></textarea>
+        </div>
+        <button type="submit" class="fsub">
+          <i class="fas fa-paper-plane"></i> Enviar Mensaje
+        </button>
+        <p class="form-note"><i class="fas fa-lock" style="color:var(--mint)"></i> Tu información es privada y segura</p>
+        <div class="success-msg" id="successMsg">
+          <i class="fas fa-check-circle"></i> ¡Gracias! Te contactaremos pronto por WhatsApp.
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="fbrand">
+        <div class="logo">
+          <div class="logo-icon"><i class="fas fa-tooth"></i></div>
+          <div class="logo-text">
+            Dental Polanco
+            <span class="logo-sub">Zapopan, Jalisco</span>
+          </div>
+        </div>
+        <p>Clínica dental especializada en ortodoncia infantil y odontología general. Comprometidos con la salud bucal de toda tu familia en Zapopan, Jalisco.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/dralilianapolanco/?locale=es_LA" class="soc" target="_blank" rel="noopener" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="https://wa.me/523316070488" class="soc" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>Servicios</h4>
+        <div class="flinks">
+          <a href="#servicios"><i class="fas fa-chevron-right"></i>Ortodoncia Infantil</a>
+          <a href="#servicios"><i class="fas fa-chevron-right"></i>Limpieza Dental</a>
+          <a href="#servicios"><i class="fas fa-chevron-right"></i>Blanqueamiento</a>
+          <a href="#servicios"><i class="fas fa-chevron-right"></i>Extracciones</a>
+          <a href="#servicios"><i class="fas fa-chevron-right"></i>Revisión General</a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h4>Contacto y Horarios</h4>
+        <div class="fcontact">
+          <div class="fi"><i class="fas fa-map-marker-alt"></i><span>Av. Guadalupe 6691, Zapopan, Jalisco, México</span></div>
+          <div class="fi"><i class="fas fa-phone"></i><span>+52 33 1607 0488</span></div>
+          <div class="fi"><i class="fab fa-whatsapp"></i><span>+52 33 1607 0488</span></div>
+          <div class="fi"><i class="fas fa-clock"></i><span>Lun – Vie: 9:00 am – 7:00 pm</span></div>
+          <div class="fi"><i class="fas fa-clock"></i><span>Sábado: 9:00 am – 2:00 pm</span></div>
+          <div class="fi"><i class="fas fa-times-circle"></i><span>Domingo: Cerrado</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container">
+    <div class="footer-bottom">
+      <p>© 2025 <span class="ac">Dental Polanco</span> · Todos los derechos reservados</p>
+      <p>Av. Guadalupe 6691, Zapopan, Jalisco · <span class="ac">+52 33 1607 0488</span></p>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ── Navbar scroll effect ──────────────
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('stuck', window.scrollY > 60);
+}, { passive: true });
+
+// ── Hamburger menu ────────────────────
+const burger = document.getElementById('burger');
+const navLinks = document.getElementById('navLinks');
+burger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  const spans = burger.querySelectorAll('span');
+  const isOpen = navLinks.classList.contains('open');
+  spans[0].style.transform = isOpen ? 'rotate(45deg) translate(5px,5px)' : '';
+  spans[1].style.opacity = isOpen ? '0' : '';
+  spans[2].style.transform = isOpen ? 'rotate(-45deg) translate(5px,-5px)' : '';
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  burger.querySelectorAll('span').forEach(s => { s.style.transform = ''; s.style.opacity = ''; });
+}));
+
+// ── Intersection Observer (fade-in) ───
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('show'); observer.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+
+// ── Counter animation ─────────────────
+function animateCount(el, target, duration = 1400) {
+  let start = null;
+  const step = ts => {
+    if (!start) start = ts;
+    const progress = Math.min((ts - start) / duration, 1);
+    el.textContent = Math.floor(progress * target);
+    if (progress < 1) requestAnimationFrame(step);
+    else el.textContent = target;
+  };
+  requestAnimationFrame(step);
+}
+const counterObs = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const target = parseInt(e.target.dataset.count);
+      animateCount(e.target, target);
+      counterObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.5 });
+document.querySelectorAll('[data-count]').forEach(el => counterObs.observe(el));
+
+// ── Contact form ──────────────────────
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  const nombre = document.getElementById('nombre').value.trim();
+  const telefono = document.getElementById('telefono').value.trim();
+  if (!nombre || !telefono) {
+    alert('Por favor completa tu nombre y teléfono.');
+    return;
+  }
+  const servicio = document.getElementById('servicio').value;
+  const mensaje = document.getElementById('mensaje').value.trim();
+  const text = encodeURIComponent(
+    `Hola, me gustaría agendar una cita en Dental Polanco.\n` +
+    `Nombre: ${nombre}\n` +
+    `Teléfono: ${telefono}\n` +
+    (servicio ? `Servicio: ${servicio}\n` : '') +
+    (mensaje ? `Mensaje: ${mensaje}` : '')
+  );
+  window.open(`https://wa.me/523316070488?text=${text}`, '_blank');
+  document.getElementById('successMsg').style.display = 'block';
+  this.reset();
+});
+
+// ── Gallery tabs (visual only) ────────
+document.querySelectorAll('.gtab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.gtab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+</script>
+</body>
+</html>
